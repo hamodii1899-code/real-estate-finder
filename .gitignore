@@ -1,0 +1,18 @@
+# secrets
+.env
+.env.*
+!.env.example
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+
+# dependencies and builds
+node_modules/
+.dart_tool/
+build/
+.gradle/
+.cxx/
+.idea/
+local.properties
+.flutter-plugins
+.flutter-plugins-dependencies
